@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Duality</string>
+    <string name="tagline">Futuristic Game Showcase &amp; Hub</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Cari Game</string>
+    <string name="nav_catalog">Katalog</string>
+    <string name="nav_categories">Kategori</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Auth -->
+    <string name="login_title">Selamat Datang di Duality</string>
+    <string name="login_subtitle">Masuk ke akun Anda untuk mengelola produk &amp; game</string>
+    <string name="register_title">Buat Akun Duality</string>
+    <string name="register_subtitle">Daftar untuk mulai mengelola katalog game</string>
+    <string name="email_or_username">Email atau Username</string>
+    <string name="full_name">Nama Lengkap</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="password">Kata Sandi</string>
+    <string name="confirm_password">Konfirmasi Kata Sandi</string>
+    <string name="btn_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="no_account">Belum punya akun? Daftar</string>
+    <string name="has_account">Sudah punya akun? Masuk</string>
+    <string name="logout">Keluar</string>
+
+    <!-- Home -->
+    <string name="home_welcome">Halo,</string>
+    <string name="home_featured">Game Unggulan</string>
+    <string name="home_all_games">Semua Game</string>
+    <string name="view_all">Lihat Semua</string>
+    <string name="stat_total_games">Total Game</string>
+    <string name="stat_total_categories">Kategori</string>
+
+    <!-- Products / Catalog -->
+    <string name="search_placeholder">Cari produk atau game&#8230;</string>
+    <string name="all_categories">Semua Kategori</string>
+    <string name="add_product">Tambah Produk</string>
+    <string name="edit_product">Edit Produk</string>
+    <string name="delete_product">Hapus Produk</string>
+    <string name="product_title">Judul Produk</string>
+    <string name="product_description">Deskripsi</string>
+    <string name="product_category">Kategori</string>
+    <string name="product_cover">Gambar Cover</string>
+    <string name="product_itch_link">Link itch.io</string>
+    <string name="open_itch">Buka di itch.io</string>
+
+    <!-- Categories -->
+    <string name="manage_categories">Kelola Kategori</string>
+    <string name="add_category">Tambah Kategori</string>
+    <string name="edit_category">Edit Kategori</string>
+    <string name="delete_category">Hapus Kategori</string>
+    <string name="category_name">Nama Kategori</string>
+    <string name="category_desc">Deskripsi Kategori</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil Pengguna</string>
+    <string name="user_role">Member / Content Creator</string>
+    <string name="github_repository">Repository GitHub Duality</string>
+
+    <!-- Actions & Alerts -->
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="confirm_delete_title">Konfirmasi Hapus</string>
+    <string name="confirm_delete_product_msg">Apakah Anda yakin ingin menghapus produk ini?</string>
+    <string name="confirm_delete_cat_msg">Apakah Anda yakin ingin menghapus kategori ini?</string>
+    <string name="empty_products">Belum ada produk. Tambahkan produk pertama Anda!</string>
+    <string name="empty_categories">Belum ada kategori tersedia.</string>
+
+    <!-- Form halaman (Tambah/Edit Game, Kategori, Profil) -->
+    <string name="form_game_subtitle_add">Bagikan game barumu ke komunitas Duality</string>
+    <string name="form_game_subtitle_edit">Perbarui informasi game kamu</string>
+    <string name="form_category_subtitle_add">Kelompokkan game dengan kategori baru</string>
+    <string name="form_category_subtitle_edit">Perbarui nama dan deskripsi kategori</string>
+    <string name="form_save_changes">Simpan Perubahan</string>
+    <string name="form_section_cover">Cover Game</string>
+    <string name="form_section_info">Informasi</string>
+    <string name="form_section_preview">Pratinjau</string>
+    <string name="form_section_danger">Zona Berbahaya</string>
+    <string name="form_section_personal">Data Diri</string>
+    <string name="form_cover_placeholder">Pratinjau cover akan muncul di sini</string>
+    <string name="form_cover_pick">Pilih gambar dari galeri</string>
+    <string name="form_cover_change">Ubah gambar dari galeri</string>
+    <string name="form_cover_remove">Hapus gambar</string>
+    <string name="form_title_hint">Contoh: Cyber Neon Tactics</string>
+    <string name="form_desc_hint">Ceritakan tentang game kamu…</string>
+    <string name="form_category_name_hint">Contoh: Cyberpunk</string>
+    <string name="form_category_desc_hint">Jelaskan jenis game di kategori ini…</string>
+    <string name="form_category_preview_name">Nama Kategori</string>
+    <string name="form_category_preview_desc">Deskripsi kategori akan tampil di sini</string>
+    <string name="form_delete_category">Hapus Kategori</string>
+    <string name="edit_profile_title">Edit Profil</string>
+    <string name="edit_profile_subtitle">Perbarui data diri dan foto kamu</string>
+    <string name="edit_profile_photo">Foto Profil</string>
+    <string name="edit_profile_photo_url">Link Foto</string>
+    <string name="edit_profile_photo_hint">Tempel link gambar (https://…). Kosongkan untuk memakai ikon default.</string>
+    <string name="edit_profile_change_photo">Ubah foto dari galeri</string>
+    <string name="edit_profile_remove_photo">Hapus foto</string>
+</resources>

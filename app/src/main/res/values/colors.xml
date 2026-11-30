@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Duality Dark Futuristic Palette -->
+    <color name="bg_main">#000000</color>
+    <color name="bg_surface">#0A0C14</color>
+    <color name="bg_card">#121624</color>
+    <color name="bg_card_elevated">#181D2E</color>
+    <color name="bg_input">#151928</color>
+
+    <!-- Accents -->
+    <color name="electric_blue">#2F6BFF</color>
+    <color name="electric_blue_dark">#1A4FC4</color>
+    <color name="electric_blue_light">#5C8EFF</color>
+    <color name="electric_blue_glow">#332F6BFF</color>
+    <color name="cyan_accent">#00E5FF</color>
+    <color name="purple_accent">#8B5CF6</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_tertiary">#64748B</color>
+
+    <!-- Borders and Strokes -->
+    <color name="card_stroke">#222C46</color>
+    <color name="card_stroke_blue">#2F6BFF</color>
+    <color name="divider_color">#1E263B</color>
+
+    <!-- Status & Alerts -->
+    <color name="danger_red">#EF4444</color>
+    <color name="danger_red_bg">#2D1517</color>
+
+    <color name="success_green">#10B981</color>
+    <color name="success_green_bg">#112920</color>
+</resources>

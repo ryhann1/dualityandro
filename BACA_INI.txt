@@ -1,0 +1,11 @@
+Timpa/tambahkan file ke project duality (struktur folder sama persis).
+File BARU : AddEditCategoryActivity.java, EditProfileActivity.java, styles_forms.xml,
+            activity_add_edit_category.xml, bg_input_error.xml, bg_bottom_bar.xml, bg_icon_badge.xml
+File DIUBAH: AndroidManifest.xml, strings.xml (ada tambahan string di bawah), DatabaseHelper.java,
+            CategoryFragment.java, ProfileFragment.java, AddEditProductActivity.java,
+            activity_add_edit_product.xml, activity_edit_profile.xml
+PENTING: strings.xml & AndroidManifest.xml versi ini berasal dari duality_2.zip; kalau kamu sudah mengubahnya, gabung manual (tambahan saja).
+DatabaseHelper naik ke versi 2 (kolom profile_image). Data lama aman (ALTER TABLE).
+Kode belum dikompilasi - kalau ada error build, kirim pesan errornya.
+TAMBAHAN: bg_edit_badge.xml (baru), fragment_profile.xml (tombol Edit Profil & Kelola Kategori kini menyamping + badge pensil di avatar), EditProfileActivity & ProfileFragment diperbarui.
+V3: AvatarUtils.java (baru). Link foto dihapus; foto dipilih dari galeri lewat pensil di Edit Profil. Badge pensil di halaman Profil dihapus. Tambah Kategori jadi FAB (+) kanan bawah.
